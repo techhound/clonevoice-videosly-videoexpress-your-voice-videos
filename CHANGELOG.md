@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.3 (custom script question)
+
+- The agent now asks whether to use your own script. If yes, it waits for the upload or paste and keeps your wording; if no, it writes the script from your idea as before.
+- Documentation change only; not yet run end to end.
+
 ## 0.3.2 (orientation question)
 
 - The agent now asks whether to make a vertical (9:16) or horizontal (16:9) video when the request does not say, in place of defaulting to vertical.

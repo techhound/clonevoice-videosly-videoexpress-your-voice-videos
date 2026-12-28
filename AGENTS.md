@@ -1,6 +1,6 @@
 # Running the three-app workflow
 
-For a production request, follow [PLAYBOOK.md](PLAYBOOK.md). Unless the user already stated it, ask whether they want vertical (9:16) or horizontal (16:9) before writing the script. Its [app references](skills/clonevoice-videosly-videoexpress-your-voice-videos/SKILL.md) give the control names, tool arguments and fallback branches. A request to review or edit these files is a documentation task.
+For a production request, follow [PLAYBOOK.md](PLAYBOOK.md). Unless the user already stated it, ask whether they want vertical (9:16) or horizontal (16:9) before writing the script. Also ask whether they want to use their own script, unless they already supplied one or declined. If yes, wait for it and keep their wording; if no, write it from the idea. Its [app references](skills/clonevoice-videosly-videoexpress-your-voice-videos/SKILL.md) give the control names, tool arguments and fallback branches. A request to review or edit these files is a documentation task.
 
 Use browser automation at app.clonevoice.ai for the MP3 and at app.videoexpress.ai for private silent shots. Only Videosly has a direct MCP. Use it to find the connected shots, assemble them with the connected clone, and edit, review and optionally render the project.
 
