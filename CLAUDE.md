@@ -1,6 +1,6 @@
 # Claude workflow instructions
 
-Use [PLAYBOOK.md](PLAYBOOK.md) for a production run, or use the packaged [skill](skills/clonevoice-videosly-videoexpress-your-voice-videos/SKILL.md) with its references. Begin with the user's MP3 and idea. Check that the current conversation exposes both browser control and working Videosly MCP tools.
+Use [PLAYBOOK.md](PLAYBOOK.md) for a production run, or use the packaged [skill](skills/clonevoice-videosly-videoexpress-your-voice-videos/SKILL.md) with its references. Begin with the user's MP3 and idea. Unless the user already stated it, ask whether they want vertical (9:16) or horizontal (16:9) before writing the script. Check that the current conversation exposes both browser control and working Videosly MCP tools.
 
 Clone the voice by browser at app.clonevoice.ai. Make the silent clips by browser at app.videoexpress.ai. Use Videosly MCP for connected media, composition, edits and delivery. If one operation is absent, automate just that operation at app.videosly.ai and return to MCP. The [browser fallback](skills/clonevoice-videosly-videoexpress-your-voice-videos/references/videosly-browser-fallback.md) describes the unverified voice picker and same-project recovery **(to confirm in app)**.
 

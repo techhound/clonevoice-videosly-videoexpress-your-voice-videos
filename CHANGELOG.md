@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2 (orientation question)
+
+- The agent now asks whether to make a vertical (9:16) or horizontal (16:9) video when the request does not say, in place of defaulting to vertical.
+- Documentation change only; not yet run end to end.
+
 ## 0.3.1 (2026-12-04, stall guard)
 
 - Found why two test videos hung on "generating": CloneVoice had finished every voice take and Videosly never picked one up. It happened only when several cloned-voice videos overlapped.

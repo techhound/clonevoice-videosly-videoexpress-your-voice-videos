@@ -15,7 +15,7 @@ Give your AI one recording of your voice and one idea. CloneVoice makes the narr
 
 ## Run the workflow
 
-1. Paste the prompt below, attach your MP3 and describe your idea. You can say “landscape,” name a caption style or request music. Defaults are about 30 seconds, vertical, captions on and no music.
+1. Paste the prompt below, attach your MP3 and describe your idea. You can say “vertical” or “horizontal,” name a caption style or request music. If you don’t say which shape, the agent asks whether you want vertical (9:16) or horizontal (16:9). Defaults are about 30 seconds, captions on and no music.
 2. The agent clones your voice using the CloneVoice browser app and writes a short script. Approve the narration. You also handle any sign-in, permission or consent screen.
 3. The agent makes the silent shots in VideoExpress. Its clips appear in the Videosly connector. Your voice arrives through the separate CloneVoice connection. Videosly assembles both into one project.
 4. Review the project and ask for any edits. Say “render an MP4” when you want a file.
@@ -25,7 +25,7 @@ Give your AI one recording of your voice and one idea. CloneVoice makes the narr
 ## Copy this prompt
 
 ```text
-Use my attached MP3 and idea to make one editable, captioned Videosly video in my cloned voice. Use preferences I already gave you. Otherwise aim for 30 seconds, 9:16, captions on and no music. Ask only for a missing input or, if unclear, whether the voice is mine or I have written permission to clone it.
+Use my attached MP3 and idea to make one editable, captioned Videosly video in my cloned voice. Use preferences I already gave you. Otherwise aim for 30 seconds, captions on and no music. Unless I already said which, ask me whether I want vertical (9:16) or horizontal (16:9) and wait for my answer before writing the script or creating anything. Otherwise ask only for a missing input or, if unclear, whether the voice is mine or I have written permission to clone it.
 
 1. Check browser automation and the Videosly MCP in this chat. Read videosly_get_guide and videosly_get_usage. I handle sign-in, passwords, codes, keys, authorization, consent, Terms, billing and user screens privately. Pause browser observation during handoff and resume on a nonsensitive screen.
 2. Use browser automation at app.clonevoice.ai to clone my MP3, or reuse my finished clone if My Voices already has one. I attach the file and tick the terms box myself. If the browser cannot attach it, leave the uploader open for me. Keep the clone's exact name and any explicitly shown nonsecret voice ID.

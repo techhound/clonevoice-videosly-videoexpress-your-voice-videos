@@ -8,7 +8,7 @@ Give the agent **one MP3 of your voice and one idea**. CloneVoice makes the narr
 
 1. Use a chat that has browser automation and the Videosly MCP. You need access to voice cloning in CloneVoice, clip generation in VideoExpress and MCP in Videosly. Videosly documents MCP as an All-Access feature. [Videosly setup help](https://videosly.ai/knowledge-base/getting-started/)
 2. Paste the [short prompt](PROMPT_COMPACT.md), attach the MP3 and describe the video. For example, “This is my voice. Explain why water gathers on the outside of a cold glass, in landscape.” [ChatGPT setup](CHATGPT_SETUP.md)
-3. Approve the segmented narration. The agent uses your existing app connections or brings you to the step that needs your private sign-in, key or consent. The default is about 30 seconds, vertical, with captions and no music.
+3. Approve the segmented narration. The agent uses your existing app connections or brings you to the step that needs your private sign-in, key or consent. If you haven’t said which shape you want, it asks whether you want vertical (9:16) or horizontal (16:9). The default is about 30 seconds, with captions and no music.
 4. Review the editable Videosly project. Ask for an MP4 when you want a file.
 
 ## How the apps connect

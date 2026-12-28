@@ -5,7 +5,7 @@ description: Turn an MP3 of the user's voice and a video idea into a captioned V
 
 # Make a video in the user's own voice
 
-Take the MP3 and the idea. Default to about 30 seconds, vertical 9:16, captions on and no music unless directed otherwise. Return one editable Videosly project. Render an MP4 when requested.
+Take the MP3 and the idea. Default to about 30 seconds, captions on and no music unless directed otherwise. Orientation has no default: unless the user already stated it, ask whether they want vertical (9:16) or horizontal (16:9) and wait for the answer before writing the script or creating anything. Use that ratio for every clip and pass it as `aspectRatio` to `videosly_generate_video`. Return one editable Videosly project. Render an MP4 when requested.
 
 1. Check that the chat has browser automation and the Videosly MCP. Read `videosly_get_guide` and `videosly_get_usage`. Ask only for a missing input or clarification of voice ownership or written permission. The user handles passwords, sign-in, keys, permissions, consent and Terms, billing, transactions and user-management screens privately.
 2. Use the browser at app.clonevoice.ai to clone the supplied MP3. Reuse a completed clone of the same speaker if one is already in My Voices. Attaching the file and ticking the terms box are the user's steps. Keep the clone's name and the numeric `id` from its result block in My Voices (not the `uuid`). [CloneVoice procedure](references/clonevoice-browser-flow.md)
